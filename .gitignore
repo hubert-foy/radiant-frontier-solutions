@@ -1,0 +1,16 @@
+# Node packages
+node_modules/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Environment variables*.env
+.env.local
+
