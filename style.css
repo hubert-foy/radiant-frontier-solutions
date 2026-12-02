@@ -45,17 +45,30 @@ header {
     gap: 10px;
 }
 
-.logo-accent {
-    background-color: #66b3ff;
-    color: #003366;
-    padding: 6px 10px;
-    border-radius: 6px;
-    font-weight: bold;
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    text-decoration: none;
+}
+
+.logo-image {
+    width: 60px;
+    height: 60px;
+
+    object-fit: contain;
+
+    flex-shrink: 0;
 }
 
 .logo-text {
     color: white;
-    font-weight: bold;
+
+    font-size: 1.25rem;
+    font-weight: 700;
+
+    letter-spacing: 0.5px;
 }
 
 nav a {
@@ -433,4 +446,388 @@ label {
 
 nav a.active {
     color: #66b3ff;
+}
+
+@media (max-width: 768px) {
+
+    .logo-image {
+        width: 45px;
+        height: 45px;
+    }
+
+    .logo-text {
+        font-size: 1rem;
+    }
+
+}
+
+.logo-image {
+    transition: transform 0.3s ease;
+}
+
+.logo:hover .logo-image {
+    transform: scale(1.05);
+}
+
+.capability-hero {
+    text-align: center;
+    background: #003366;
+    color: white;
+    padding: 80px 20px;
+    border-radius: 10px;
+    margin-bottom: 50px;
+}
+
+.company-profile,
+.core-competencies,
+.differentiators,
+.company-data,
+.capability-cta {
+    padding: 60px 20px;
+}
+
+.company-profile,
+.differentiators,
+.company-data,
+.capability-cta {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.core-competencies h2,
+.company-profile h2,
+.differentiators h2,
+.company-data h2,
+.capability-cta h2 {
+    text-align: center;
+    color: #003366;
+    margin-bottom: 40px;
+}
+
+.competencies-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+}
+
+.competency-card {
+    width: 320px;
+
+    background: white;
+
+    padding: 25px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+
+    transition: transform 0.3s ease;
+}
+
+.competency-card:hover {
+    transform: translateY(-5px);
+}
+
+.differentiators ul {
+    max-width: 900px;
+    margin: 0 auto;
+
+    line-height: 1.8;
+}
+
+.info-grid {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 25px;
+
+    justify-content: center;
+}
+
+.info-grid div {
+
+    min-width: 220px;
+
+    background: white;
+
+    padding: 20px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.capability-cta {
+    text-align: center;
+    background: #f4f7fb;
+    border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+
+    .competency-card {
+        width: 100%;
+    }
+
+    .info-grid {
+        flex-direction: column;
+    }
+
+}
+
+
+.naics-section {
+    padding: 60px 20px;
+}
+
+.naics-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.naics-card {
+    width: 280px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.naics-card h3 {
+    color: #003366;
+    margin-bottom: 10px;
+}
+
+.past-performance {
+    padding: 60px 20px;
+    background: #f7f9fc;
+}
+
+.performance-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+}
+
+.performance-card {
+    width: 320px;
+
+    background: white;
+
+    padding: 25px;
+
+    border-left: 5px solid #003366;
+
+    border-radius: 10px;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.download-section {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.download-btn {
+    display: inline-block;
+
+    background: #003366;
+    color: white;
+
+    padding: 15px 30px;
+
+    border-radius: 30px;
+
+    text-decoration: none;
+
+    font-weight: bold;
+}
+
+.download-btn:hover {
+    background: #0055a5;
+}
+
+.capability-hero {
+
+    background-image:
+        linear-gradient(
+            rgba(0,51,102,0.85),
+            rgba(0,51,102,0.85)
+        ),
+        url("images/capabilities-bg.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 120px 20px;
+
+    border-radius: 12px;
+}
+
+
+.impact-metrics {
+
+    display: flex;
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    gap: 40px;
+
+    padding: 40px 20px;
+
+    background: #003366;
+
+    color: white;
+
+    border-radius: 12px;
+
+    margin-top: 40px;
+}
+
+.metric {
+    text-align: center;
+}
+
+.capability-list {
+    max-width: 800px;
+    margin: 0 auto;
+    padding-left: 25px;
+    line-height: 1.8;
+}
+
+.capability-list li {
+    margin-bottom: 12px;
+    color: #333;
+}
+
+.services-hero {
+    background:
+        linear-gradient(
+            rgba(0,51,102,0.90),
+            rgba(0,51,102,0.90)
+        ),
+        url("images/services-bg.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 120px 20px;
+
+    border-radius: 12px;
+
+    margin-bottom: 50px;
+}
+
+.service-category {
+    padding: 60px 20px;
+}
+
+.category-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.category-header h2 {
+    color: #003366;
+}
+
+.service-grid {
+    display: flex;
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    gap: 25px;
+}
+
+.service-item {
+
+    width: 320px;
+
+    padding: 25px;
+
+    background: white;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 4px 12px rgba(0,0,0,0.08);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.service-item:hover {
+
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 10px 30px rgba(0,0,0,0.15);
+}
+
+.service-item h3 {
+    color: #003366;
+    margin-bottom: 12px;
+}
+
+.services-cta {
+
+    text-align: center;
+
+    background: #f5f8fc;
+
+    padding: 80px 20px;
+
+    border-radius: 12px;
+
+    margin: 50px 20px;
+}
+
+.back-to-top {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-decoration: none;
+
+    color: #FFD700;
+
+    transition: all 0.3s ease;
+}
+
+.top-text {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #1203ee;
+    margin-bottom: 3px;
+}
+
+.top-arrow {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #1203ee;
+    line-height: 1;
+}
+
+.back-to-top:hover {
+    transform: translateY(-3px);
+}
+
+.back-to-top:hover .top-text,
+.back-to-top:hover .top-arrow {
+    color: #1203ee;
 }

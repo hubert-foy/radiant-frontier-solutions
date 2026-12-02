@@ -60,3 +60,71 @@ if (contactForm) {
     });
 
 }
+
+<a href="index.html"></a>
+
+const menuButton =
+    document.querySelector(".menu-toggle");
+
+const navMenu =
+    document.querySelector(".nav-menu");
+
+if (menuButton && navMenu) {
+
+    menuButton.addEventListener("click", () => {
+
+        navMenu.classList.toggle("active");
+
+        const expanded =
+            menuButton.getAttribute(
+                "aria-expanded"
+            ) === "true";
+
+        menuButton.setAttribute(
+            "aria-expanded",
+            !expanded
+        );
+
+    });
+
+}
+
+const menuButton =
+    document.querySelector(".menu-toggle");
+
+const navMenu =
+    document.querySelector(".nav-menu");
+
+if (menuButton && navMenu) {
+
+    menuButton.addEventListener("click", () => {
+
+        navMenu.classList.toggle("active");
+
+        const expanded =
+            menuButton.getAttribute("aria-expanded") === "true";
+
+        menuButton.setAttribute(
+            "aria-expanded",
+            !expanded
+        );
+    });
+}
+
+const backToTopLink =
+    document.querySelector(".back-to-top");
+
+if (backToTopLink) {
+
+    backToTopLink.addEventListener("click", function (event) {
+
+        event.preventDefault();
+
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+
+    });
+
+}
